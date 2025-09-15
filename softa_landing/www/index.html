@@ -1,0 +1,25 @@
+{% extends "templates/web.html" %}
+{% block page_content %}
+<nav class="container">
+  <a href="/">Home</a>
+  <a href="/about">About</a>
+  <a href="/privacy">Privacy</a>
+  <a href="/terms">Terms</a>
+  <a href="/contact">Contact</a>
+</nav>
+<section class="container">
+  <h1>Welcome to Neotec</h1>
+  
+<div class="hero">
+  <p class="lead">A clean, simple landing page for your Frappe site.</p>
+  <div class="btn-row">
+    <a class="btn primary" href="/login">Login</a>
+    <a class="btn" href="/signup">Register</a>
+  </div>
+</div>
+
+</section>
+<footer>
+  <div class="container">© { "{ frappe.utils.now_datetime().year }" } Neotec</div>
+</footer>
+{% endblock %}

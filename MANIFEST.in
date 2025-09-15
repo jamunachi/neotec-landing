@@ -1,0 +1,3 @@
+recursive-include softa_landing/public *
+recursive-include softa_landing/www *.html
+include LICENSE

@@ -1,0 +1,19 @@
+{% extends "templates/web.html" %}
+{% block page_content %}
+<nav class="container">
+  <a href="/">Home</a>
+  <a href="/about">About</a>
+  <a href="/privacy">Privacy</a>
+  <a href="/terms">Terms</a>
+  <a href="/contact">Contact</a>
+</nav>
+<section class="container">
+  <h1>About Neotec</h1>
+  
+<p>Neotec is a lightweight landing experience implemented as a Frappe app. Customize the content in <code>softa_landing/www/</code> and the look & feel in <code>softa_landing/public/css/theme.css</code>.</p>
+
+</section>
+<footer>
+  <div class="container">© { "{ frappe.utils.now_datetime().year }" } Neotec</div>
+</footer>
+{% endblock %}

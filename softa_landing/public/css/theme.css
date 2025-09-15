@@ -1,0 +1,11 @@
+/* Minimal theme styles for the Softa landing */
+:root { --softa-maxw: 980px; }
+.container { max-width: var(--softa-maxw); margin: 0 auto; padding: 2rem 1rem; }
+.hero { padding: 4rem 0; text-align: center; }
+.hero h1 { font-size: 2.2rem; margin-bottom: .5rem; }
+.hero p { font-size: 1.1rem; opacity: .8; }
+.btn-row { display: inline-flex; gap: .75rem; margin-top: 1.25rem; }
+.btn { display: inline-block; padding: .6rem 1rem; border-radius: .5rem; text-decoration: none; border: 1px solid #ccc; }
+.btn.primary { border-color: #0d6efd; }
+footer { margin-top: 4rem; padding: 2rem 0; text-align: center; font-size: .9rem; opacity: .8; }
+nav a { margin-right: .75rem; }
